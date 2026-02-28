@@ -1,0 +1,44 @@
+.flip {
+  perspective: 1000px;
+}
+
+.flip .card {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  transform-style: preserve-3d;
+  transition: transform 0.6s;
+}
+
+
+.flip .card.flipped {
+  transform: rotateY(180deg);
+}
+
+
+.flip .card .face {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  top: 0;
+  left: 0;
+}
+
+
+.flip .card .back {
+  transform: rotateY(180deg);
+}
+
+
+.inner {
+  width: 100%;
+  height: 100%;
+}
+
+.inner img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
